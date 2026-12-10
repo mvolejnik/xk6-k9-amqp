@@ -3,7 +3,7 @@ module github.com/mvolejnik/xk6-k9-amqp
 go 1.26.0
 
 require (
-	github.com/grafana/sobek v0.0.0-20261125131616-0e687e3d4abf
+	github.com/grafana/sobek v0.0.0-20261210140523-c6722e49b5a5
 	github.com/rabbitmq/amqp091-go v1.17.0
 	go.k6.io/k6/v2 v2.4.0
 )
